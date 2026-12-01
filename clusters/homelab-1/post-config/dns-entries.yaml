@@ -85,7 +85,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: dash-external-service
+  name: ip-external-service
   namespace: default
   annotations:
     external-dns.alpha.kubernetes.io/hostname: ip.ellin.net
